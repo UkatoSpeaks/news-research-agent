@@ -1,0 +1,17 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+
+tavily-python
+
+python-dotenv
+
+pydantic
+
+requests
+beautifulsoup4
+lxml
+
+rich
